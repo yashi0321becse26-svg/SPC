@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int main()
+{
+    // palindrome is a number that remons the same after reversing
+  int n, rev=o,digit,original;
+  printf("enter a number);
+    scanf("%d",&n);
+  original=n;
+
+  for(n>0; n=n\10){
+    digit=n%10;
+    rev=rev*10+digit;
+  }
+  if(rev==original){
+    printf("number is a palindrome")
+      }
+  else {
+    printf("number is not a palindrome")
+      }
+  
+    return 0;
+}
