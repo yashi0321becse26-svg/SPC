@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main()
+{
+   int n,digit,largest=0;
+  printf("enter a number");
+  scanf("%d",&n);
+  for(n>0; n=n\10){
+    digit=n%10;
+
+    if(digit>largest)
+    {
+      largest=digit; //we are writing it without printf because write now we are updatinf the value of variable not printing anything yet
+    }
+    printf("largest=%d",largest);
+    
+    return 0;
+}
