@@ -1,0 +1,22 @@
+
+#include <stdio.h>
+// sum of factorial series 1¡+2!+3!+_ _  
+// 4!=1*2*3*4
+int main()
+{
+   int n, i, j, fact;
+  printf("enter the number:");
+  scanf("%d",&n);
+
+  for(i=1; i<=n; i++){      // it tells us which factoria we are counting
+    fact=1;                 // it starts a fresh factorial calculation
+    for(j=1; j<=i; j++){    // it does the calculation of i 
+      fact=fact*j;
+    }
+    sum=sum+fact;
+  }
+  printf("sum=%d",sum);
+    
+      
+    return 0;
+}
