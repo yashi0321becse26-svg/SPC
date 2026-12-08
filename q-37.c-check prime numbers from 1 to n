@@ -1,0 +1,25 @@
+
+#include <stdio.h>
+int main()
+{
+    int n,i,j,isprime;
+  printf("enter a number");
+  scanf("%d",&n);
+
+  for(i=2; i<n; i++) {        //number we are checking if that number is prime or not
+    isprime=1;          // asssuming if the number is prime for ex 2 is a prime no. so isprime is 1 and for ex no. is 6 it will check the numbers from j that will divide 6 it will start from 2 and 
+                        // as we know 6 is divisible by 2 so their is no need to check if it is dividible by 3 so it will break the loop and isprime will becomme=0
+
+  for(j=2; j<i; j++)      //number we use to divide i to check wether it is prime or not
+    {
+      if(i%j==0)
+      {
+        isprime=0;
+        break;
+      }
+      if(isprime=1)
+        printf("%d",&i);
+    }
+        
+    return 0
+}
