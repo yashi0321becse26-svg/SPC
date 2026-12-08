@@ -1,0 +1,23 @@
+
+#include <stdio.h>
+int main()
+{
+    // fibonacci series means add the previous two numbers to get the next number ,for ex 01123458
+
+  int n, a=0, b=1, c, i;
+
+  printf("enter the number of terms");
+  scanf("%d",&n);
+
+  for(i=1; i<=n; i++){
+    printf("%d",a);       // prints the current value of a
+    
+    c=a+b;                //round   a    b     c=a+b
+     a=b;                 //   1    0    1       1
+    b=c;                 //    2    1     1       2
+                         //    3     1     2       3
+                        //     4      2     3       5
+                        //      5      3     5       8
+  
+    return 0;
+}
