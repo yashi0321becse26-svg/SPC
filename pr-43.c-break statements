@@ -1,0 +1,17 @@
+//Write a program that continuously accepts numbers from the user. Stop when the user enters a negative number.
+
+#include <stdio.h>
+int main()
+{
+int n;
+  while(1){        // it creates an infinte loop
+printf("enter a number");
+scanf("%d",&n);
+
+    if(n<0){
+      break;
+        }
+    printf("%d\n",n);
+  }
+    return 0;
+}
