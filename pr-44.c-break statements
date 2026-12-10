@@ -1,0 +1,14 @@
+//Write a program to find the first 3-digit number divisible by 11 using a for loop and break.
+
+#include <stdio.h>
+int main()
+{
+   for(i=100; i<999; i++){
+     if(i%11==0)
+     {
+       printf("%d",i);
+       break
+         }
+   }
+    return 0;
+}
