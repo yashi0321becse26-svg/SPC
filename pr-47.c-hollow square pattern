@@ -1,0 +1,26 @@
+#include <stdio.h>
+int main()
+{
+    int i,j,n=5;
+  for(i=1; i<=n; i++)      // number of rows
+    {
+      for(j=1; j<=n; j++)     // number of columns
+        { 
+          if(i==1 || i==n || j==1 || j==n)     //i==1 means first row, i==n means 5 row, j==1 means firest column, j==n means 5 column
+          {
+            printf("*");                     // it will print satrs in the 1,5 row and 1,5 column
+          }
+        else
+          {
+            printf(" ");                   // it will not print anything if it not these rows
+        }
+    }
+  printf("/n");                   
+    }
+    return 0;
+}
+// *****
+// *   *
+// *   *
+// *   *
+// *****
