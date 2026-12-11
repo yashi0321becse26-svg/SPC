@@ -7,7 +7,7 @@ int main()
     {
         for(j=1; j<=n-i; j++)          // in right aligned triangle we do need spaces but we do not need them in left aligned triangle
         {
-            printf(" ");
+            printf(" ");  
         }
 
         for(k=1; k<=i; k++)       
@@ -15,7 +15,12 @@ int main()
             printf("*");
         }
 
-        printf("\n");
+        printf("\n");                  //    *
+                                    //      **    
+                                 //        ***
+                                //        ****
+                               //        *****
+                        
     }
 
     return 0;
