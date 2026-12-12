@@ -1,0 +1,28 @@
+//If an array contains n elements then write a program to check whether a[0] = a[n-1], a[1] = a[n-2] and so on.
+//For each test case, if the elements are equal in the defined pattern then print “Equal” else print “Not Equal”.  
+//Sample Input
+// 1 0 0 0 0  0 0 0 0 1
+//Sample Output=Equal
+#include <stdio.h>
+int main()
+{
+    int arr[10], i;
+
+    for(i = 0; i < 10; i++)
+    {
+        scanf("%d", &arr[i]);
+    }
+
+    for(i = 0; i < 5; i++)    // because yaha par 5 comparison hi honge
+    {
+        if(arr[i] != arr[9-i])
+        {
+            printf("Not Equal");
+            return 0;            // we did not use else because agar ek statement bhi sahi hota toh wo equal ho jata hame karna kya h ki ek statement galat hote hi stop kar dena h
+        }
+    }
+
+    printf("Equal");
+
+    return 0;
+}
