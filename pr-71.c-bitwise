@@ -1,0 +1,11 @@
+#include <stdio.h>
+int main()
+{
+    int a = 6, b = 4;
+    printf("%d", a | b);
+    return 0;
+}
+//output 6=0110
+//       4=0100
+//        =0110
+//        =6
