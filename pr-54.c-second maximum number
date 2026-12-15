@@ -1,0 +1,31 @@
+#include <stdio.h>
+int main()
+{
+   int i, n;
+scanf("%d",&n);  
+int arr[n];          // we have wriiten this aafter initializing n
+
+  for(i=0; i<n; i++)
+     {
+      scanf("%d",&arr[n]); 
+     }
+  int max = arr[0];       // whatever is the first number we consider it maximum first
+ int second = -1001;      // it is a constraint given in question  -1000 <= arr[i] <= 1000      
+                                                  // ex- 5,15,10,20,30
+     for(i=0; i<n; i++)                          // n0.     max      second
+       {                                         // 5        5        -1001
+         if(arr[i]>max)                          // 15       15         5
+         {                                       // 10       15         10     see thats why we wrote if statement for the no. the condition will become false
+           second=max;                           // 20       20         15        for ex- arr[i](15)> max(5)
+           max=arr[i];                           // 30       30         20                 second=5(max)         max=15(arr[i])
+         }               
+         else if(arr[i]>second && arr[i]<max)
+         {
+           second=arr[i];
+         }
+       }
+  printf("%d",second );
+  
+    return 0;
+
+}
