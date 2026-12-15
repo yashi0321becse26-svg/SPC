@@ -7,10 +7,10 @@ int main()
     printf("Enter a number: ");
     scanf("%d", &n);
 
-    for( n > 0; n = n / 10)
+    for( ;n > 0; n = n / 10)
     {
         digit = n % 10;
-        sum = sum + rem;
+        sum = sum + digit;
     }
 
     printf("Sum of digits = %d", sum);
