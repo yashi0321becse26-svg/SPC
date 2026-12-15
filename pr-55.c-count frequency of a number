@@ -1,0 +1,27 @@
+void frequency(int a[], int T)     //this was given in ques
+{
+int i,j,count;              //i= selects one number, j= check other numbers if their are no. simmilar to i
+  int visited[T];
+
+  for(i=0; i<T; i++)
+    {
+      visited=0;     // visited = numbers we have counted ,and till now we havent counted any number
+    }
+  for(i=0; i<T; i++)
+    {
+      if(visited==0)
+      {                      //count tells us how many times a number appears ,so if visited==0 so we will count that no. and so count=1
+        count=1
+          
+          for(j=i+1; j<T; j++)        //5   6   5   7   7   8   6   4   5
+          {                          // 0   1   2   3   4   5   6   7   8 
+                 if(a[i]==a[j])      // i is 0 then j will check the next no which is i+1 =1 
+                 { 
+                   count++;         // it will count that no.
+                   visited=1;       // and visited will become 1
+                 }
+          }
+        printf("%d-%d\n",a[i],count);
+}
+    }
+}
