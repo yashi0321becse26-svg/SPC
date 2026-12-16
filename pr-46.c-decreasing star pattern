@@ -2,9 +2,9 @@
 int main()
 {
     int i,j,k,n;
-  for(i=1; i<=n; i++)
+  for(i=n; i>=1; i--)
   {
-    for(k=n; k>=i; k--)         // ******
+    for(k=1; k>=i; k++)         // ******
     {                           // *****
       printf("*");              // ***
     }                           // **
