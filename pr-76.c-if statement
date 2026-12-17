@@ -1,0 +1,17 @@
+//input a number and check whether it is a three-digit number. If yes, print its square.
+
+#include <stdio.h>
+
+int main()
+{
+  int n;
+  scanf("%d",&n);
+
+  if(n>=100 && n<=999)
+printf("square = %d",n*n);
+  
+    else
+    printf("it is not a 3 digit number");
+
+    return 0;
+}
