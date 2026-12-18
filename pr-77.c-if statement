@@ -1,0 +1,16 @@
+//Input a number. If it is a perfect square, print its square root.
+
+#include <stdio.h>
+
+int main()
+{
+    int n,root;
+  scanf("%d",&n);
+
+  root = square root(n);
+  
+  if(root*root=n)
+    printf("square root=%d",root);
+  
+    return 0;
+}
