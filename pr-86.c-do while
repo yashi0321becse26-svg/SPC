@@ -1,0 +1,24 @@
+//print number in reverse
+#include <stdio.h>
+
+int main()
+{
+    int n;
+
+    scanf("%d", &n);
+
+    do                      // it executesd the code the first and then check
+    {
+        printf("%d", n);
+
+        if(n > 1)            // mentioned in the question numbers from n to 1 should be seperated by space
+        {
+            printf(" ");
+        }
+
+        n--;
+
+    } while(n >= 1);           // it checks the code afterwards
+
+    return 0;
+}
