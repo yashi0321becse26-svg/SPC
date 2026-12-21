@@ -1,0 +1,60 @@
+//Given a string, you need to test the characters for their uniqueness. If all the characters occur at most 1 time in the string, then print “YES”, otherwise if some character occurs at least twice in the string print “NO”.
+
+//Input Format:
+
+//The first line of input contains an integer T denoting the no of test cases . Then T test cases follow. Each test case contains the string str. 
+//Function void isUniqueChars(char *str) will take the string as parameter and print YES or NO according to the occurence of characters in it.
+//Output Format:
+
+//For each test case, print YES or NO in new lines.
+//Constraints:
+
+//1 <= T <= 10
+//Given string can contain any valid ASCII character.
+//Sample Input
+
+//2
+//CodeQuotient
+//Coding
+//Sample Output
+
+//NO
+//YES
+
+// Return 1 if string contains all unique characters, else return 0
+int isUniqueChars(char *str){
+  int i,j;
+     
+    for(i=0; str[i]!=0; i++)         // it is the variables
+    {
+        for(j=i+1; str[j]!=0; j++)    // it is the variable used to compare with i that is why we wrote j=i+1 so we can compare it with the next variable
+        {
+            if(str[i]==str[j])        //Think of it this way:
+                                       //- i = your seat number in a classroom.
+                                    //- str[i] = the student sitting in that seat.
+                                     //- '\0' = the sign saying the classroom list has ended.
+            {                         //We need to check the student/list entry, not the seat number.
+                return 0;
+            }
+        }
+    }
+   
+    return 1;
+}
+
+int main()                  // this part was given
+{
+  int t,i,j=0;
+  char a[50], b[50];
+  scanf("%d",&t);
+  while(t--)
+  {
+    scanf("%s", a);
+    if(isUniqueChars(a)){
+      printf("YES");
+    }else{
+      printf("NO");
+    }
+    printf("\n");
+  }
+}
