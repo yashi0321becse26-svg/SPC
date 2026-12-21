@@ -1,0 +1,15 @@
+//swap two variables
+#include <stdio.h>
+int main()
+{
+int a,b,c;
+    
+    scanf("%d %d",&a,&b);
+    
+    c=a; 
+    a=b;
+    b=c;
+    
+    printf("%d\n%d",a,b); // it prints both the number in different line
+    return 0;
+}
