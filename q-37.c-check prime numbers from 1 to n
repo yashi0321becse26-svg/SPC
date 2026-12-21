@@ -17,9 +17,12 @@ int main()
         isprime=0;
         break;
       }
-      if(isprime=1)
+}
+      if(isprime==1)
+    {
         printf("%d",&i);
     }
+}
         
     return 0
 }
