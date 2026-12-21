@@ -1,0 +1,50 @@
+//Write a program to add one to each digit of a number.
+
+//First line of input will contain a number N = number of test cases. Next N lines will contain number n as test case where 1<=n<=99999.
+
+//For each input case, add one to each digit of n, and print the new number.
+//Sample Input
+
+//3
+//1239
+//9999
+//19
+//Sample Output
+
+//2350
+//11110
+//30
+
+#include <stdio.h>
+int main()
+{
+
+   int t,n,result,place,digit;
+    
+    scanf("%d",&t);
+    
+    while(t--){
+        scanf("%d",&n);
+        result=0; 
+        place=1;
+    
+    for(; n>0; n=n/10)
+    {
+      digit=n%10;
+        result=result+(digit+1)*place;
+        place=place*10;
+    }
+        printf("%d\n",result);
+    }
+        
+    return 0;
+}
+
+//Digit	   Digit + 1	   Place	  Added to result
+//9	          10	         1	       10
+//3	           4	         10	        40
+//2	           3	         100	       300
+//1	           2	         1000	        2000
+//Final result:
+
+//10+40+300+2000={2350}
