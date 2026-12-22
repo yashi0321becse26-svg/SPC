@@ -1,0 +1,19 @@
+//Given a string, you need to test if it is palindrome or not. If the string is palindrome print “YES”, otherwise print “NO”.
+
+int isPalindrome(char *str)
+{
+    int i,length;
+
+  while(str[i]!='\0')  //Keep running the loop as long as the current character is NOT the ending character.
+    {                  // we are using while loop because it will count the variables to calculate the length 
+      length++;       // M A D A M \0
+    }                 // 0 1 2 3 4 5
+  for(i=0; str[i]<length/2; i++)        // length/2 because comparison is with the other half only
+    {
+      if(str[i]!= str[length-1-i])   // str[0]!= str[4]  
+      {
+        return 0;
+      }
+    }
+    return 1;
+}
