@@ -1,0 +1,20 @@
+//Given a string, the task is to reverse it.
+
+//For example, if the string is "Hello" , reversed string is "olleH".
+
+void reverseString(char *str)
+{
+    int i,length;
+    char temp;
+
+  while(str[length]!=0)
+    {
+      length++;
+    }
+  for(i=0; i<length/2; i++)         // because we have to reverse only the half side H E L L O = O L L E H  see the middle h is same 
+    {
+      temp=str[i];                  // ex temp = H
+      str[i]=str[length-1-i];      //  str[0]=str[4]
+      str[length-1-i]=temp;         // str[4]=H    H=O
+    }                               // OLLEO since H=O   OLLEH   in same way we will do it for l and e
+}
